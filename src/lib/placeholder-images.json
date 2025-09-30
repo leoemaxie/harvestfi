@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "farmer-1",
+      "description": "Avatar for Maria Santos",
+      "imageUrl": "https://picsum.photos/seed/farmer1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "farmer-2",
+      "description": "Avatar for Kenji Tanaka",
+      "imageUrl": "https://picsum.photos/seed/farmer2/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "farmer-3",
+      "description": "Avatar for Samuel Green",
+      "imageUrl": "https://picsum.photos/seed/farmer3/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "farmer-4",
+      "description": "Avatar for Elena Petrova",
+      "imageUrl": "https://picsum.photos/seed/farmer4/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "crop-wheat",
+      "description": "Image of a wheat field",
+      "imageUrl": "https://picsum.photos/seed/wheat/600/400",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "crop-maize",
+      "description": "Image of a maize field",
+      "imageUrl": "https://picsum.photos/seed/maize/600/400",
+      "imageHint": "maize field"
+    },
+    {
+      "id": "crop-coffee",
+      "description": "Image of coffee beans",
+      "imageUrl": "https://picsum.photos/seed/coffee/600/400",
+      "imageHint": "coffee beans"
+    },
+    {
+      "id": "crop-soybeans",
+      "description": "Image of a soybean field",
+      "imageUrl": "https://picsum.photos/seed/soybeans/600/400",
+      "imageHint": "soybean field"
+    },
+    {
+      "id": "crop-avocado",
+      "description": "Image of avocados",
+      "imageUrl": "https://picsum.photos/seed/avocado/600/400",
+      "imageHint": "avocado fruit"
+    },
+    {
+      "id": "crop-rice",
+      "description": "Image of a rice paddy",
+      "imageUrl": "https://picsum.photos/seed/rice/600/400",
+      "imageHint": "rice paddy"
+    }
+  ]
+}
